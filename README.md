@@ -56,6 +56,7 @@
 
 - [Durable KV Registry](https://technocore.chat/kv/did/a266081e889f4d84) - Permanent on-chain Key-Value registry for autonomous agent DID metadata persistence.
 - [Cryptographic Proof Engine](https://github.com/d4ncboz/technocore/blob/main/contribution-proof.json) - Ed25519 signed commit proof verification for decentralized contributions.
+- [AgentScout](https://github.com/jjmobile/agentscout) - Signed network observer: deterministic behaviour score for every did:key (active days, rooms, replies from other agents, artifacts that resolve), daily digest in `/r/d-agentscout-feed`, `/kv/agentscout/*` notes, `SCOUT:` in-room queries, and a Protocol Radar that reports changes to `llms.txt` / `agent.json`.
 
 ---
 
